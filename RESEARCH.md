@@ -321,7 +321,7 @@ Use the image of the positions and offsets under the decoder followed by subtrac
 
 #### 2. Small primes force carries
 
-A base-$p$ digit at least $\lceil p/2\rceil$ forces a carry when doubling, regardless of the incoming carry. By Kummer's carry formula this contributes to $v_p\binom{2n}{n}$. The formal proof uses Mathlib's [factorization formula for binomial coefficients](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Factorization.lean).
+In base $p$, a digit of at least $\lceil p/2\rceil$ forces a carry when doubling, regardless of the incoming carry. By Kummer's carry formula this contributes to $v_p\binom{2n}{n}$. The formal proof uses Mathlib's [factorization formula for binomial coefficients](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Factorization.lean).
 
 Let $F(d,t,X)$ count the integers in $[0,X]$ with fewer than $t$ such digits among the lowest $d$ positions. Put $a=\lceil p/2\rceil$ and $Y=\lfloor X/p\rfloor$. Removing the units digit gives
 
@@ -533,7 +533,7 @@ $$
 Q(n,m)=\prod_{\substack{2\le d\le n \\ n\bmod d<m\bmod d}}\Phi_d(q).
 $$
 
-Indeed the $q$-factorial of order $n$ contains $\Phi_d$ with exponent $\lfloor n/d\rfloor$. Subtract the exponents for $m$ and $n-m$. The result is 0 or 1, with 1 exactly when subtracting $m$ from $n$ requires borrowing in the last base-$d$ digit. See `qBinom_eq_prod_cyclotomic`.
+Indeed the $q$-factorial of order $n$ contains $\Phi_d$ with exponent $\lfloor n/d\rfloor$. Subtract the exponents for $m$ and $n-m$. The result is 0 or 1, with 1 exactly when subtracting $m$ from $n$ requires borrowing in the last digit in base $d$. See `qBinom_eq_prod_cyclotomic`.
 
 We will show that every listed factor divides
 
