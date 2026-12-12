@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean formalization and Levin’s paper for the original result."
+type: software
+title: "Levin’s weighted binomial inequality in Lean"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/levin-binomial-lean"
+abstract: "A Lean proof of Levin’s weighted binomial inequality for every integer from 7 onward, including the equality case. Developed with OpenAI Codex."

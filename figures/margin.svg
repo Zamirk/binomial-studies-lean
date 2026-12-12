@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img" aria-labelledby="title desc">
+<title id="title">Relative margin in Levin’s inequality</title>
+<desc id="desc">The two sides agree at 7. The relative margin rises to 16.67 percent at 8, oscillates and reaches 0.335 percent at 150. The panels use different scales.</desc>
+<rect width="100%" height="100%" rx="16" fill="#fafcfd"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32.00" y="44.00" fill="#153149" font-size="28" font-weight="700" text-anchor="start">By how much does the left side exceed the right?</text>
+<text x="32.00" y="76.00" fill="#476177" font-size="18" font-weight="400" text-anchor="start">Difference as a percentage of the right side. Each point uses exact binomial sums.</text>
+<path d="M32.00 96.00 L1088.00 96.00" stroke="#d4e0e6" stroke-width="1"/>
+<path d="M550.00 117.00 L550.00 423.00" stroke="#d4e0e6" stroke-width="1"/>
+<text x="37.00" y="134.00" fill="#153149" font-size="21" font-weight="700" text-anchor="start">First values</text>
+<text x="505.00" y="134.00" fill="#476177" font-size="17" font-weight="400" text-anchor="end">n = 7–20</text>
+<path d="M86.00 393.00 L505.00 393.00" stroke="#476177" stroke-width="1"/>
+<text x="74.00" y="398.00" fill="#476177" font-size="15" font-weight="400" text-anchor="end">0%</text>
+<path d="M86.00 344.56 L505.00 344.56" stroke="#d4e0e6" stroke-width="1"/>
+<text x="74.00" y="349.56" fill="#476177" font-size="15" font-weight="400" text-anchor="end">4%</text>
+<path d="M86.00 296.11 L505.00 296.11" stroke="#d4e0e6" stroke-width="1"/>
+<text x="74.00" y="301.11" fill="#476177" font-size="15" font-weight="400" text-anchor="end">8%</text>
+<path d="M86.00 247.67 L505.00 247.67" stroke="#d4e0e6" stroke-width="1"/>
+<text x="74.00" y="252.67" fill="#476177" font-size="15" font-weight="400" text-anchor="end">12%</text>
+<path d="M86.00 199.22 L505.00 199.22" stroke="#d4e0e6" stroke-width="1"/>
+<text x="74.00" y="204.22" fill="#476177" font-size="15" font-weight="400" text-anchor="end">16%</text>
+<text x="86.00" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">7</text>
+<text x="118.23" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">8</text>
+<text x="182.69" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">10</text>
+<text x="247.15" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">12</text>
+<text x="311.62" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">14</text>
+<text x="376.08" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">16</text>
+<text x="440.54" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">18</text>
+<text x="505.00" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">20</text>
+<path d="M86.00 393.00 L86.00 393.00" stroke="#006d68" stroke-width="3"/>
+<circle cx="86.00" cy="393.00" r="6" fill="#ad4426" stroke="white" stroke-width="1.5"/>
+<path d="M118.23 393.00 L118.23 191.15" stroke="#006d68" stroke-width="3"/>
+<circle cx="118.23" cy="191.15" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M150.46 393.00 L150.46 367.23" stroke="#006d68" stroke-width="3"/>
+<circle cx="150.46" cy="367.23" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M182.69 393.00 L182.69 379.98" stroke="#006d68" stroke-width="3"/>
+<circle cx="182.69" cy="379.98" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M214.92 393.00 L214.92 294.42" stroke="#006d68" stroke-width="3"/>
+<circle cx="214.92" cy="294.42" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M247.15 393.00 L247.15 337.78" stroke="#006d68" stroke-width="3"/>
+<circle cx="247.15" cy="337.78" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M279.38 393.00 L279.38 366.67" stroke="#006d68" stroke-width="3"/>
+<circle cx="279.38" cy="366.67" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M311.62 393.00 L311.62 337.95" stroke="#006d68" stroke-width="3"/>
+<circle cx="311.62" cy="337.95" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M343.85 393.00 L343.85 344.43" stroke="#006d68" stroke-width="3"/>
+<circle cx="343.85" cy="344.43" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M376.08 393.00 L376.08 361.53" stroke="#006d68" stroke-width="3"/>
+<circle cx="376.08" cy="361.53" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M408.31 393.00 L408.31 355.00" stroke="#006d68" stroke-width="3"/>
+<circle cx="408.31" cy="355.00" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M440.54 393.00 L440.54 354.41" stroke="#006d68" stroke-width="3"/>
+<circle cx="440.54" cy="354.41" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M472.77 393.00 L472.77 362.16" stroke="#006d68" stroke-width="3"/>
+<circle cx="472.77" cy="362.16" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<path d="M505.00 393.00 L505.00 362.31" stroke="#006d68" stroke-width="3"/>
+<circle cx="505.00" cy="362.31" r="6" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<text x="132.23" y="195.15" fill="#006d68" font-size="16" font-weight="700" text-anchor="start">16.67%</text>
+<text x="82.00" y="378.00" fill="#ad4426" font-size="15" font-weight="700" text-anchor="middle">0%</text>
+<text x="598.00" y="134.00" fill="#153149" font-size="21" font-weight="700" text-anchor="start">Larger values</text>
+<text x="1065.00" y="134.00" fill="#476177" font-size="17" font-weight="400" text-anchor="end">n = 21–150</text>
+<path d="M647.00 393.00 L1065.00 393.00" stroke="#476177" stroke-width="1"/>
+<text x="635.00" y="398.00" fill="#476177" font-size="15" font-weight="400" text-anchor="end">0%</text>
+<path d="M647.00 356.67 L1065.00 356.67" stroke="#d4e0e6" stroke-width="1"/>
+<text x="635.00" y="361.67" fill="#476177" font-size="15" font-weight="400" text-anchor="end">0.5%</text>
+<path d="M647.00 320.33 L1065.00 320.33" stroke="#d4e0e6" stroke-width="1"/>
+<text x="635.00" y="325.33" fill="#476177" font-size="15" font-weight="400" text-anchor="end">1%</text>
+<path d="M647.00 284.00 L1065.00 284.00" stroke="#d4e0e6" stroke-width="1"/>
+<text x="635.00" y="289.00" fill="#476177" font-size="15" font-weight="400" text-anchor="end">1.5%</text>
+<path d="M647.00 247.67 L1065.00 247.67" stroke="#d4e0e6" stroke-width="1"/>
+<text x="635.00" y="252.67" fill="#476177" font-size="15" font-weight="400" text-anchor="end">2%</text>
+<path d="M647.00 211.33 L1065.00 211.33" stroke="#d4e0e6" stroke-width="1"/>
+<text x="635.00" y="216.33" fill="#476177" font-size="15" font-weight="400" text-anchor="end">2.5%</text>
+<path d="M647.00 175.00 L1065.00 175.00" stroke="#d4e0e6" stroke-width="1"/>
+<text x="635.00" y="180.00" fill="#476177" font-size="15" font-weight="400" text-anchor="end">3%</text>
+<text x="647.00" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">21</text>
+<text x="708.57" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">40</text>
+<text x="773.37" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">60</text>
+<text x="838.18" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">80</text>
+<text x="902.98" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">100</text>
+<text x="983.99" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">125</text>
+<text x="1065.00" y="418.00" fill="#476177" font-size="15" font-weight="400" text-anchor="middle">150</text>
+<polyline points="647.00,205.38 650.24,224.89 653.48,233.40 656.72,234.43 659.96,243.41 663.20,251.03 666.44,254.36 669.68,259.63 672.92,265.29 676.16,269.09 679.40,272.99 682.64,277.20 685.88,280.69 689.12,283.93 692.36,287.22 695.60,290.23 698.84,293.00 702.09,295.70 705.33,298.26 708.57,300.65 711.81,302.94 715.05,305.13 718.29,307.20 721.53,309.18 724.77,311.08 728.01,312.88 731.25,314.61 734.49,316.27 737.73,317.86 740.97,319.38 744.21,320.84 747.45,322.25 750.69,323.60 753.93,324.90 757.17,326.16 760.41,327.36 763.65,328.53 766.89,329.65 770.13,330.74 773.37,331.79 776.61,332.80 779.85,333.78 783.09,334.73 786.33,335.65 789.57,336.55 792.81,337.41 796.05,338.25 799.29,339.06 802.53,339.85 805.78,340.62 809.02,341.36 812.26,342.08 815.50,342.79 818.74,343.47 821.98,344.14 825.22,344.79 828.46,345.42 831.70,346.03 834.94,346.63 838.18,347.22 841.42,347.79 844.66,348.34 847.90,348.89 851.14,349.42 854.38,349.93 857.62,350.44 860.86,350.93 864.10,351.41 867.34,351.88 870.58,352.34 873.82,352.79 877.06,353.23 880.30,353.66 883.54,354.08 886.78,354.50 890.02,354.90 893.26,355.30 896.50,355.68 899.74,356.06 902.98,356.43 906.22,356.80 909.47,357.16 912.71,357.51 915.95,357.85 919.19,358.19 922.43,358.52 925.67,358.84 928.91,359.16 932.15,359.47 935.39,359.78 938.63,360.08 941.87,360.37 945.11,360.67 948.35,360.95 951.59,361.23 954.83,361.51 958.07,361.78 961.31,362.04 964.55,362.30 967.79,362.56 971.03,362.81 974.27,363.06 977.51,363.31 980.75,363.55 983.99,363.79 987.23,364.02 990.47,364.25 993.71,364.47 996.95,364.70 1000.19,364.91 1003.43,365.13 1006.67,365.34 1009.91,365.55 1013.16,365.76 1016.40,365.96 1019.64,366.16 1022.88,366.36 1026.12,366.55 1029.36,366.74 1032.60,366.93 1035.84,367.12 1039.08,367.30 1042.32,367.48 1045.56,367.66 1048.80,367.83 1052.04,368.01 1055.28,368.18 1058.52,368.35 1061.76,368.51 1065.00,368.68" stroke="#006d68" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<circle cx="647.00" cy="205.38" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<circle cx="708.57" cy="300.65" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<circle cx="773.37" cy="331.79" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<circle cx="838.18" cy="347.22" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<circle cx="902.98" cy="356.43" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<circle cx="983.99" cy="363.79" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<circle cx="1065.00" cy="368.68" r="5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<text x="1065.00" y="350.68" fill="#006d68" font-size="16" font-weight="700" text-anchor="end">0.335%</text>
+<path d="M32.00 444.00 L1088.00 444.00" stroke="#d4e0e6" stroke-width="1"/>
+<text x="32.00" y="475.00" fill="#ad4426" font-size="17" font-weight="700" text-anchor="start">Equality at 7</text>
+<text x="200.00" y="475.00" fill="#006d68" font-size="17" font-weight="700" text-anchor="start">Strict inequality for every n ≥ 8</text>
+<text x="1088.00" y="475.00" fill="#476177" font-size="16" font-weight="400" text-anchor="end">The panels use different scales.</text>
+</g></svg>

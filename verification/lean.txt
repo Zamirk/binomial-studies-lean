@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Levin/Recurrence
+Checking Levin/Positivity
+Checking Levin/Main
+Checking Levin
+def Levin.weight : ℕ → ℚ :=
+fun k => ↑((2 * k - 1).choose k)
+def Levin.expectation : ℕ → (ℕ → ℕ) → ℚ :=
+fun m f => (∑ k ∈ Finset.Icc 1 m, Levin.weight k * ↑(f k)) / ∑ k ∈ Finset.Icc 1 m, Levin.weight k
+Levin.weighted_binomial (n : ℕ) (hn : 7 ≤ n) :
+  (2 * Levin.expectation (n / 3) fun k => (n - 1 - 2 * k).choose k) ≥
+    Levin.expectation (n / 3) fun k => (n - 2 * k).choose k
+Levin.strict_inequality (n : ℕ) (hn : 8 ≤ n) :
+  (2 * Levin.expectation (n / 3) fun k => (n - 1 - 2 * k).choose k) >
+    Levin.expectation (n / 3) fun k => (n - 2 * k).choose k
+Levin.equality_seven :
+  (2 * Levin.expectation (7 / 3) fun k => (7 - 1 - 2 * k).choose k) =
+    Levin.expectation (7 / 3) fun k => (7 - 2 * k).choose k
+Levin.increasing_tail (m : ℕ) (hm : 12 ≤ m) : 1 < Levin.D m ∧ 0 < Levin.change m
+'Levin.first_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.second_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.gap_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.increasing_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.A_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.weighted_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.strict_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levin.equality_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Levin.Recurrence
+replaying Levin.Positivity
+replaying Levin.Main
+Kernel replay completed.
