@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.combine' depends on axioms: [propext]
+'BinomialSteps.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.wilson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.block_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.exact_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.smooth_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.smooth_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.periodic_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.repeating' depends on axioms: [propext, Quot.sound]
+'BinomialSteps.difference_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.remainder_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.remove_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.remove_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.periodic_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.weighted_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.sign_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.leading_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialSteps.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound
+replaying Sharp
+Kernel replay completed.

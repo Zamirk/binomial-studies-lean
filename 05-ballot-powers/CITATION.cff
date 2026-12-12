@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the shorter Lean argument and credit the original Lean proofs listed in ATTRIBUTION.md."
+type: software
+title: "Odd powers of ballot numbers in Lean"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/binomial-studies-lean"
+url: "https://github.com/Zamirk/binomial-studies-lean/tree/main/05-ballot-powers"
+abstract: "A proof of divisibility for all odd powers and all prefixes of Pascal’s triangle, developed with OpenAI Codex and adapted from the work of @tchayen and @azmiozgen."

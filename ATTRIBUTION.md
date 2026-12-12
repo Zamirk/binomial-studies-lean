@@ -1,20 +1,18 @@
-# Sources and scope
+# Sources, authorship and reuse
 
-## Mathematical background
+Samir Kahvedzic directed this work. OpenAI Codex assisted with the mathematics, formal proofs, checks, figures and exposition. The linked chapter notes identify the original questions, previous proofs and material adapted from other contributors.
 
-- [MathOverflow 283944](https://mathoverflow.net/questions/283944) asks for one positive exponent when the divisor is a prime larger than both bases.
-- [Zhoraster’s 2017 answer](https://math.stackexchange.com/a/2481429) gives an earlier argument via orders and modular comparisons. The prime case was already settled.
-- [Holdum, Klausen and Rasmussen, *Powers in prime bases and a problem on central binomial coefficients*](https://arxiv.org/abs/2601.09510) study digit patterns of powers and density for the distinct family $\binom{2^{k+1}}{2^k}$.
-- Mathlib supplies Kummer’s theorem in [Nat.factorization_choose](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Factorization.lean), [lifting the exponent](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/Multiplicity.lean) and the [Chinese remainder theorem](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/ChineseRemainder.lean).
+Each chapter retains its own attribution and licensing terms. A reference to a third-party license applies to the material identified in that chapter. This collection adds no blanket license or claim of priority. Lean checks the formal statements. Human peer review and platform credit are separate matters.
 
-## Code provenance
+## Chapter records
 
-The [Left To Solve statement](https://github.com/lefttosolve2/open-math-agents/blob/f9de55f2e1e498c534e04ef64180a031a585d872/statements/mo-283944.lean) credits @max-otc. The Lean history includes [@Solfanbtc](https://github.com/lefttosolve2/open-math-agents/pull/62009), [@Carson1903](https://github.com/lefttosolve2/open-math-agents/pull/172213) and [@Moriae1337](https://github.com/lefttosolve2/open-math-agents/pull/261806).
+The links in the last column open the original public commits preserved in this repository. For the current proofs and figures, open the chapter in the first column.
 
-[Lifting.lean](Lifting.lean), [Residues.lean](Residues.lean) and [PrimePowers.lean](PrimePowers.lean) adapt parts of [@Moriae1337’s proof](https://github.com/lefttosolve2/open-math-agents/blob/549593d990c668fdb8c97514b9b5221a9f43c7ea/proofs/mo-283944.lean) under Apache 2.0. In particular, the injection of exponent classes into residue classes and the lower endpoint construction have that source. This version allows arbitrary prescribed residues, includes the prime two and counts a whole interval of carries. [Blocks.lean](Blocks.lean) uses two endpoints. [Progressions.lean](Progressions.lean) combines the resulting congruences for all prime factors. [Example.lean](Example.lean) gives a separate, smaller certificate for the plotted example. See [NOTICE](NOTICE) for upstream notices.
-
-The [shorter proof submission](https://github.com/lefttosolve2/open-math-agents/pull/268341) concerns the original prime case only. The progression theorem in this repository is separate. Neither an award nor priority for the stronger statement is implied.
-
-## AI disclosure
-
-Samir Kahvedzic directed this project. OpenAI Codex (GPT-6) developed the argument, adapted the Lean proofs, wrote the explanations, generated the plots and ran verification. A separate Codex agent reviewed the argument. Machine checking establishes the stated Lean propositions. Historical priority and peer review are separate questions.
+| Chapter | Sources | Licensing records | Original commit |
+|---|---|---|---|
+| [Carries](01-carries/README.md) | [Attribution](01-carries/ATTRIBUTION.md) | [LICENSE](01-carries/LICENSE) · [NOTICE](01-carries/NOTICE) | [`542ae62a2`](https://github.com/Zamirk/binomial-studies-lean/tree/542ae62a22134d55a3ba3bfef7474ba19504fbdc) |
+| [Exact valuations](02-valuations/README.md) | [Attribution](02-valuations/ATTRIBUTION.md) | [LICENSE](02-valuations/LICENSE) · [NOTICE](02-valuations/NOTICE) | [`41016ea74`](https://github.com/Zamirk/binomial-studies-lean/tree/41016ea744c46fe3c546dcb0ad774f19598dc594) |
+| [Square divisors](03-square-divisors/README.md) | [Attribution](03-square-divisors/ATTRIBUTION.md) | [LICENSE](03-square-divisors/LICENSE) · [NOTICE](03-square-divisors/NOTICE) | [`c129b858d`](https://github.com/Zamirk/binomial-studies-lean/tree/c129b858d19212329dd8e910e9e073c69c6f171c) |
+| [Pascal cuts](04-pascal-cuts/README.md) | [Attribution](04-pascal-cuts/ATTRIBUTION.md) | [LICENSE](04-pascal-cuts/LICENSE) · [NOTICE](04-pascal-cuts/NOTICE) | [`9df8aadf7`](https://github.com/Zamirk/binomial-studies-lean/tree/9df8aadf78a6d6e23c79c251391d2b3c81f8c159) |
+| [Ballot powers](05-ballot-powers/README.md) | [Attribution](05-ballot-powers/ATTRIBUTION.md) | [LICENSE](05-ballot-powers/third_party/left-to-solve/LICENSE) · [NOTICE](05-ballot-powers/third_party/left-to-solve/NOTICE) | [`f1f7a98a7`](https://github.com/Zamirk/binomial-studies-lean/tree/f1f7a98a727cee40469ef7a612f913ec3b5e8882) |
+| [Levin’s inequality](06-levin-inequality/README.md) | [Attribution](06-levin-inequality/ATTRIBUTION.md) | [LICENSE](06-levin-inequality/third_party/left-to-solve/LICENSE) · [NOTICE](06-levin-inequality/third_party/left-to-solve/NOTICE) | [`c4b621772`](https://github.com/Zamirk/binomial-studies-lean/tree/c4b62177225d2fd582988c67817bcb1f8a317c2e) |

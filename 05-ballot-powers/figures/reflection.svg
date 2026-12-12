@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img">
+<title>Why the odd powers cancel</title><desc>Row 17 through column 12. Reduce each coefficient modulo 7 before taking adjacent differences.</desc>
+<rect width="1120" height="500" rx="14" fill="#fafcfd"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32.00" y="45.00" fill="#152e42" font-size="28" font-weight="700" text-anchor="start">Why the odd powers cancel</text>
+<text x="32.00" y="78.00" fill="#4b6475" font-size="17" font-weight="400" text-anchor="start">Row 17 through column 12. Reduce each coefficient modulo 7 before taking adjacent differences.</text>
+<path d="M32.00 99.00 L1088.00 99.00" stroke="#d4e0e6" stroke-width="1"/>
+<text x="32.00" y="142.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Column</text>
+<text x="32.00" y="184.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Residue</text>
+<text x="32.00" y="312.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Difference</text>
+<path d="M637.00 113.00 L637.00 431.00" stroke="#d4e0e6" stroke-width="1"/>
+<path d="M152.00 306.00 L1088.00 306.00" stroke="#94adbb" stroke-width="1.5"/>
+<text x="183.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="183.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">1</text>
+<rect x="166" y="282" width="34" height="24" rx="3" fill="#00796e"/>
+<text x="183.00" y="274.00" fill="#00796e" font-size="17" font-weight="700" text-anchor="middle">+1</text>
+<text x="253.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="253.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">3</text>
+<rect x="236" y="258" width="34" height="48" rx="3" fill="#00796e"/>
+<text x="253.00" y="250.00" fill="#00796e" font-size="17" font-weight="700" text-anchor="middle">+2</text>
+<text x="323.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<text x="323.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">3</text>
+<text x="323.00" y="298.00" fill="#4b6475" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="393.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">3</text>
+<text x="393.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">1</text>
+<rect x="376" y="306" width="34" height="48" rx="3" fill="#b7471b"/>
+<text x="393.00" y="374.00" fill="#b7471b" font-size="17" font-weight="700" text-anchor="middle">−2</text>
+<text x="463.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<text x="463.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<rect x="446" y="306" width="34" height="24" rx="3" fill="#b7471b"/>
+<text x="463.00" y="350.00" fill="#b7471b" font-size="17" font-weight="700" text-anchor="middle">−1</text>
+<text x="533.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">5</text>
+<text x="533.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<text x="533.00" y="298.00" fill="#4b6475" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="603.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">6</text>
+<text x="603.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<text x="603.00" y="298.00" fill="#4b6475" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="697.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">7</text>
+<text x="697.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">2</text>
+<rect x="680" y="258" width="34" height="48" rx="3" fill="#00796e"/>
+<text x="697.00" y="250.00" fill="#00796e" font-size="17" font-weight="700" text-anchor="middle">+2</text>
+<text x="767.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">8</text>
+<text x="767.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">6</text>
+<rect x="750" y="210" width="34" height="96" rx="3" fill="#00796e"/>
+<text x="767.00" y="202.00" fill="#00796e" font-size="17" font-weight="700" text-anchor="middle">+4</text>
+<text x="837.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">9</text>
+<text x="837.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">6</text>
+<text x="837.00" y="298.00" fill="#4b6475" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="907.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">10</text>
+<text x="907.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">2</text>
+<rect x="890" y="306" width="34" height="96" rx="3" fill="#b7471b"/>
+<text x="907.00" y="422.00" fill="#b7471b" font-size="17" font-weight="700" text-anchor="middle">−4</text>
+<text x="977.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">11</text>
+<text x="977.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<rect x="960" y="306" width="34" height="48" rx="3" fill="#b7471b"/>
+<text x="977.00" y="374.00" fill="#b7471b" font-size="17" font-weight="700" text-anchor="middle">−2</text>
+<text x="1047.00" y="142.00" fill="#4b6475" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<text x="1047.00" y="184.00" fill="#152e42" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<text x="1047.00" y="298.00" fill="#4b6475" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<path d="M32.00 443.00 L1088.00 443.00" stroke="#d4e0e6" stroke-width="1"/>
+<text x="32.00" y="476.00" fill="#152e42" font-size="18" font-weight="700" text-anchor="start">Each positive bar has a negative partner of the same size within its block.</text>
+</g></svg>

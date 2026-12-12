@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="522" viewBox="0 0 1120 522" role="img" aria-labelledby="title description">
+<title id="title">The prime-power test leaves one boundary at row 18</title>
+<desc id="description">Of 131,070 nonempty proper monotone cuts, only 2,380 pass this necessary test.</desc>
+<rect width="1120" height="522" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">The prime-power test leaves one boundary at row 18</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">Of 131,070 nonempty proper monotone cuts, only 2,380 pass this necessary test.</text>
+<rect x="85" y="107" width="17" height="17" rx="5" fill="#006e66"/>
+<text x="111.00" y="121.00" font-size="16" text-anchor="start" font-weight="400" fill="#132e42">Ruled out by the theorem</text>
+<rect x="408" y="107" width="17" height="17" rx="5" fill="#b84617"/>
+<text x="434.00" y="121.00" font-size="16" text-anchor="start" font-weight="400" fill="#132e42">Requires a separate check</text>
+<path d="M99.00,403.00 L1073.00,403.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="87.00" y="408.00" font-size="14" text-anchor="end" font-weight="400" fill="#496273">0</text>
+<path d="M99.00,353.00 L1073.00,353.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="87.00" y="358.00" font-size="14" text-anchor="end" font-weight="400" fill="#496273">5,000</text>
+<path d="M99.00,303.00 L1073.00,303.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="87.00" y="308.00" font-size="14" text-anchor="end" font-weight="400" fill="#496273">10,000</text>
+<path d="M99.00,253.00 L1073.00,253.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="87.00" y="258.00" font-size="14" text-anchor="end" font-weight="400" fill="#496273">15,000</text>
+<path d="M99.00,203.00 L1073.00,203.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="87.00" y="208.00" font-size="14" text-anchor="end" font-weight="400" fill="#496273">20,000</text>
+<path d="M99.00,153.00 L1073.00,153.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="87.00" y="158.00" font-size="14" text-anchor="end" font-weight="400" fill="#496273">25,000</text>
+<rect x="111.0" y="402.0" width="42" height="1.0" rx="5" fill="#006e66"/>
+<text x="132.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">2</text>
+<rect x="171.5" y="401.64" width="42" height="1.36" rx="5" fill="#006e66"/>
+<text x="192.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">3</text>
+<rect x="232.0" y="396.2" width="42" height="6.8" rx="5" fill="#006e66"/>
+<text x="253.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">4</text>
+<rect x="292.5" y="379.2" width="42" height="23.8" rx="5" fill="#006e66"/>
+<text x="313.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">5</text>
+<rect x="353.0" y="341.12" width="42" height="61.88" rx="5" fill="#006e66"/>
+<text x="374.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">6</text>
+<rect x="413.5" y="279.24" width="42" height="123.76" rx="5" fill="#006e66"/>
+<text x="434.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">7</text>
+<rect x="474.0" y="208.52" width="42" height="194.48" rx="5" fill="#006e66"/>
+<text x="495.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">8</text>
+<rect x="534.5" y="159.9" width="42" height="243.1" rx="5" fill="#006e66"/>
+<text x="555.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">9</text>
+<rect x="595.0" y="159.9" width="42" height="243.1" rx="5" fill="#006e66"/>
+<text x="616.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">10</text>
+<rect x="655.5" y="208.52" width="42" height="194.48" rx="5" fill="#006e66"/>
+<text x="676.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">11</text>
+<rect x="716.0" y="279.24" width="42" height="123.76" rx="5" fill="#006e66"/>
+<text x="737.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">12</text>
+<rect x="776.5" y="341.12" width="42" height="61.88" rx="5" fill="#006e66"/>
+<text x="797.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">13</text>
+<rect x="837.0" y="379.2" width="42" height="23.8" rx="5" fill="#b84617"/>
+<text x="858.00" y="429.00" font-size="16" text-anchor="middle" font-weight="700" fill="#b84617">14</text>
+<text x="858.00" y="366.20" font-size="17" text-anchor="middle" font-weight="700" fill="#b84617">2,380</text>
+<rect x="897.5" y="396.2" width="42" height="6.8" rx="5" fill="#006e66"/>
+<text x="918.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">15</text>
+<rect x="958.0" y="401.64" width="42" height="1.36" rx="5" fill="#006e66"/>
+<text x="979.00" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">16</text>
+<rect x="1018.5" y="402.0" width="42" height="1.0" rx="5" fill="#006e66"/>
+<text x="1039.50" y="429.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">17</text>
+<text x="586.00" y="463.00" font-size="17" text-anchor="middle" font-weight="600" fill="#132e42">Last full row r</text>
+<text x="42.00" y="500.00" font-size="16" text-anchor="start" font-weight="400" fill="#496273">At r = 14, neither 14 nor 15 is a prime power. The closest cut misses half by 1.</text>
+</g>
+</svg>

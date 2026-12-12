@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite this repository for the Lean development and credit the prior contributions in ATTRIBUTION.md."
+message: "Please cite the chapter you use and credit the original work linked in ATTRIBUTION.md."
 type: software
-title: "Binomial divisibility along an arithmetic progression"
+title: "Binomial coefficients and Pascal’s triangle"
 authors:
   - family-names: Kahvedzic
     given-names: Samir
 date-released: 2026-12-12
-repository-code: "https://github.com/Zamirk/binomial-carries-lean"
-abstract: "Lean proofs of simultaneous divisibility for binomial coefficients with two exponential entries. Includes an explicit progression for modulus 72. Developed with OpenAI Codex."
-license: Apache-2.0
+repository-code: "https://github.com/Zamirk/binomial-studies-lean"
+abstract: "Six Lean studies of binomial divisibility, valuations, Pascal cuts, ballot powers and Levin’s inequality. Proofs and reproducible figures with OpenAI Codex."

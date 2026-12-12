@@ -1,0 +1,25 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'SquareSlots.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSlots.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSlots.existsCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.hits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.hits_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.few_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.count_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.few_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.hits_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.scale_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.four_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.log_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.repeated_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.fixed_prime_rate_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.fixed_prime_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.smallBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.windowRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDigits.zeroDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Slots
+replaying Digits
+replaying Windows
+Kernel replay completed.

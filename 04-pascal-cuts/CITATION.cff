@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean development and credit the prior work in ATTRIBUTION.md."
+type: software
+title: "A sharp weight bound and prime-power obstructions for cuts of Pascal’s triangle"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/binomial-studies-lean"
+url: "https://github.com/Zamirk/binomial-studies-lean/tree/main/04-pascal-cuts"
+abstract: "A Lean proof of a sharp counting bound and a necessary condition for a monotone cut to split the interior of Pascal’s triangle into equal weights. Developed with OpenAI Codex."
+license: Apache-2.0

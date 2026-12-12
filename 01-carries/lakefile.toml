@@ -1,0 +1,26 @@
+name = "binomialcarries"
+version = "0.1.0"
+defaultTargets = ["Example"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Lifting"
+
+[[lean_lib]]
+name = "Residues"
+
+[[lean_lib]]
+name = "Blocks"
+
+[[lean_lib]]
+name = "PrimePowers"
+
+[[lean_lib]]
+name = "Progressions"
+
+[[lean_lib]]
+name = "Example"
