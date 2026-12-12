@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'BinomialCarries.unit' depends on axioms: [propext]
+'BinomialCarries.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.reversals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.localClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.arbitrarilyLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.twoClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialCarries.seventyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lifting
+replaying Residues
+replaying Blocks
+replaying PrimePowers
+replaying Progressions
+replaying Example
+Kernel replay completed.
