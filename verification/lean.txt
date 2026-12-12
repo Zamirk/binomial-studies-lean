@@ -1,0 +1,27 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.R_mse_4815847_R2.mem_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2.sum_entries_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2.sum_entries_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2.rows_total_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2.total_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2.col_sum_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2_H1_R2.translated_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2_H1_R2.right_copy_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2_H1_R2.required_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2_H1_R2.spilled_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_mse_4815847_R2_H1_R2.prime_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.two_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.mass_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.prime_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.line_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalCut.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Grid
+replaying Deficit
+replaying Boundary
+Kernel replay completed.
