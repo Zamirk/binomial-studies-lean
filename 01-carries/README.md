@@ -41,6 +41,8 @@ The orange diamonds mark the progression proved in Lean. In the first 144 expone
 
 ## Reproduce the checks
 
+From the collection root, run `cd 01-carries` once before using the commands below.
+
 Use [Elan](https://github.com/leanprover/elan), Bash and Python 3. The toolchain is Lean 4.33.1 with the Mathlib revision in [lakefile.toml](lakefile.toml).
 
 ```bash

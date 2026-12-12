@@ -49,7 +49,9 @@ The [exact data](figures/quotients.csv) record the central quotients through row
 
 ## Reproduce the verification
 
-With Elan, Bash and Python 3.9 or newer, run the following from the repository root.
+From the collection root, run `cd 05-ballot-powers` once before using the commands below.
+
+With Elan, Bash and Python 3.9 or newer, run the following from this directory.
 
 ```bash
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update

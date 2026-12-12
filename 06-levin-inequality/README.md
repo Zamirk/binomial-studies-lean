@@ -38,7 +38,9 @@ The graph shows selected values through 150. [Exact calculations](figures/margin
 
 ## Reproduce the checks
 
-Use Lean 4.33.1 with the [pinned Mathlib revision](lakefile.toml), Bash and Python 3.9 or newer. From the repository root with Elan installed, run
+From the collection root, run `cd 06-levin-inequality` once before using the commands below.
+
+Use Lean 4.33.1 with the [pinned Mathlib revision](lakefile.toml), Bash and Python 3.9 or newer. From this directory with Elan installed, run
 
 ```bash
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update

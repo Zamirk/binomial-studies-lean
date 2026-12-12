@@ -28,7 +28,9 @@ The finite calculation covers all 262,142 monotone subsets for $2\le N\le18$, in
 
 ## Reproduce the checks
 
-Use [Elan](https://github.com/leanprover/elan), Git, Bash and Python 3.10 or later. The project pins Lean 4.33.1 and a Mathlib revision. From the repository root run
+From the collection root, run `cd 04-pascal-cuts` once before using the commands below.
+
+Use [Elan](https://github.com/leanprover/elan), Git, Bash and Python 3.10 or later. The project pins Lean 4.33.1 and a Mathlib revision. From this directory run
 
 ```bash
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update

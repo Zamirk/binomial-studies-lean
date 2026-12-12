@@ -52,7 +52,9 @@ The teal circles mark a sufficient condition for equality. The smaller dots show
 
 ## Verify locally
 
-With [Elan](https://github.com/leanprover/elan) and Python 3.10 or later installed, run the following from the repository root.
+From the collection root, run `cd 02-valuations` once before using the commands below.
+
+With [Elan](https://github.com/leanprover/elan) and Python 3.10 or later installed, run the following from this directory.
 
 ~~~sh
 export MATHLIB_NO_CACHE_ON_UPDATE=1

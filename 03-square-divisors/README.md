@@ -40,6 +40,8 @@ The [cover theorem](Slots.lean) uses $L$ offsets $1,\ldots,L$. The [density theo
 
 ## Read and reproduce
 
+From the collection root, run `cd 03-square-divisors` once before using the commands below.
+
 | File | Result |
 |---|---|
 | [Slots.lean](Slots.lean) | Encoding, finite cover and a single cutoff valid for all $N$ |
@@ -48,7 +50,7 @@ The [cover theorem](Slots.lean) uses $L$ offsets $1,\ldots,L$. The [density theo
 | [Proof.md](Proof.md) | Derivation of the exponent and constants |
 | [ATTRIBUTION.md](ATTRIBUTION.md) | Prior arguments, related bounds and precise claims |
 
-With Elan, Git, Bash and Python 3 installed, run the following from the repository root. Lean 4.33.1 and Mathlib are pinned. The plots need only the Python standard library.
+With Elan, Git, Bash and Python 3 installed, run the following from this directory. Lean 4.33.1 and Mathlib are pinned. The plots need only the Python standard library.
 
 ```sh
 lake update
